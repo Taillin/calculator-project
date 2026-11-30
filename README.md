@@ -14,7 +14,7 @@ Console calculator on Java with history
 - JUnit 5
 
 ## How to Run
-git clone <repo-url>
+git clone [<repo-url>](https://github.com/Taillin/calculator-project.git)
 
 cd calculator-project
 
