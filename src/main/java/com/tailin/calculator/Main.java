@@ -8,6 +8,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         HistoryManager historyManager = new HistoryManager();
+        Calculator calculator = new Calculator();
         System.out.println("Write expression in format (a + b) or 'exit' for leaving / 'help' for all commands");
         while(true){
             try {
@@ -38,7 +39,7 @@ public class Main {
                 double a = Double.parseDouble(strings[0]);
                 String op = strings[1];
                 double b = Double.parseDouble(strings[2]);
-                double result = Calculator.calculate(a, b, op);
+                double result = calculator.calculate(a, b, op);
                 historyManager.addOperation(a + " " + op + " " + b + " = " + result);
                 System.out.println(a + " " + op + " " + b + " = " + result);
             } catch (NumberFormatException e){

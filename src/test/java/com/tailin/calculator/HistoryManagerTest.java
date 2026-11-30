@@ -37,6 +37,6 @@ public class HistoryManagerTest {
     @Test
     void createdListIsEmpty() {
         HistoryManager history = new HistoryManager();
-        assertEquals(0, history.size());
+        assertEquals(0, history.size()  );
     }
 }
