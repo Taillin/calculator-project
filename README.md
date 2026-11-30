@@ -15,9 +15,13 @@ Console calculator on Java with history
 
 ## How to Run
 git clone <repo-url>
+
 cd calculator-project
+
 mvn compile
+
 mvn exec:java -Dexec.mainClass="com.tailin.calculator.Main"
+
 
 ## Testing 
 mvn test
